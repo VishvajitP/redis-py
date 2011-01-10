@@ -1,4 +1,7 @@
 # legacy imports
+import utils.http_session
+import utils.transport
+import utils.session
 from redis.client import Redis, ConnectionPool
 from redis.exceptions import RedisError, ConnectionError, AuthenticationError
 from redis.exceptions import ResponseError, InvalidResponse, InvalidData
