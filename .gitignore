@@ -3,3 +3,5 @@ redis.egg-info
 build/
 dist/
 dump.rdb
+config.bat
+node_modules

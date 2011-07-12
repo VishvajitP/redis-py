@@ -1,3 +1,4 @@
+import utils.session
 from redis.client import Redis
 from redis.connection import (
     ConnectionPool,
