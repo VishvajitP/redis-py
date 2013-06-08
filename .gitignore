@@ -5,3 +5,5 @@ dist/
 dump.rdb
 /.tox
 _build
+config.bat
+node_modules
