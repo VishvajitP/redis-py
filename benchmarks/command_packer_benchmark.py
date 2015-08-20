@@ -1,3 +1,4 @@
+import utils.session
 import socket
 import sys
 from redis.connection import (Connection, SYM_STAR, SYM_DOLLAR, SYM_EMPTY,
